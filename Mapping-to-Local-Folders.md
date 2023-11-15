@@ -5,7 +5,7 @@ and then compile / edit using a text editor.
 
 ## Step
 
-- Make sure you are using Chrome or Edge 119+. Firefox and Safari do not support required API.
+- Make sure you are using Chrome or Edge 111+. Firefox and Safari do not support required API.
 - On the LaTeX page, click `Map to a folder` in the menu
 - Select a folder. Empty folder is recommended as local changes will be discarded.
 - Click `yes` to allow the app to write to the selected folder.
