@@ -1,6 +1,6 @@
-# Test credentials for local debug
+# Provided Credentials
 
-This page gives some credentials for offline testing.
+This part gives some credentials for offline testing.
 You can use two browser tabs to run in two different identities.
 
 ## Connection
@@ -22,6 +22,13 @@ If you need a second tab:
 - Input the trust anchor in base64
 - Input the second safebag and the provided passphrase (123456)
 - Click the azure `JOIN`.
+
+NOTE:
+- Make sure exactly one node clicks the `CREATE` button
+- Make sure safebags are not reused in both tabs
+- The order of bootstrapping and connection setup does not matter.
+  If you bootstrap first and forget to setup the connection,
+  other pages (LaTeX and A-Frame) will be automatically running in offline mode without telling you so.
 
 ## Credentials
 
@@ -73,4 +80,68 @@ zfiRo/JfPmnW0bS9BIGQ183XD0RmcyNdxMzJtXKiNY12ST1G2Em5DfYHtWueywdI
 xIr0U+no8kchpCABShtoz9aqFb5TgEmbevYavyFbF5P3byqK36jELjuAvVaJAQRl
 fnI+BXFXipCPj8vqDswoovUHn/rBMXsoaUHjNqZ2/4nIBlc5PWNcDhZywF4e/Wvz
 wTeeVxSVnsyT6d8V2bTA
+```
+
+# Steps to generate your own
+
+This part describes the `ndnsec` commands to bootstrap a workspace for test using without NDN Cert.
+
+## Trust anchor
+
+```text
+$ ndnsec key-gen /ndn-workspace/test
+
+<SNIP>
+
+$ ndnsec list -vv
+pib-sqlite3:
+└─* /ndn-workspace/test
+    └─* /ndn-workspace/test/KEY/RR%EC%B6%7C%81%F5%05
+        └─* /ndn-workspace/test/KEY/RR%EC%B6%7C%81%F5%05/self/v=1698198900223
+
+$ ndnsec cert-dump /ndn-workspace/test/KEY/RR%EC%B6%7C%81%F5%05/self/v=1698198900223
+<SNIP>
+```
+
+## Credentials for node 1
+
+```text
+$ ndnsec key-gen /ndn-workspace/test/node-1
+<SNIP>
+
+$ ndnsec sign-req /ndn-workspace/test/node-1 | ndnsec cert-gen -s /ndn-workspace/test -i root
+
+<SNIP>
+
+$ ndnsec cert-install -
+
+<COPY and PASTE the above>
+OK: certificate with name [/ndn-workspace/test/node-1/KEY/%1Ei%3CvQv%E28/root/v=1698199781266] has been successfully installed
+
+$ ndnsec export -c /ndn-workspace/test/node-1/KEY/%1Ei%3CvQv%E28/root/v=1698199781266
+Passphrase for the private key: 123456
+Confirm: 123456
+<SNIP>
+```
+
+## (3) Create certificate for node 2
+
+
+```text
+$ ndnsec key-gen /ndn-workspace/test/node-2
+<SNIP>
+
+$ ndnsec sign-req /ndn-workspace/test/node-2 | ndnsec cert-gen -s /ndn-workspace/test -i root
+
+<SNIP>
+
+$ ndnsec cert-install -
+
+<COPY and PASTE the above>
+OK: certificate with name [/ndn-workspace/test/node-2/KEY/m%13%DAkId1V/root/v=1698199908737] has been successfully installed
+
+$ ndnsec export -c /ndn-workspace/test/node-2/KEY/m%13%DAkId1V/root/v=1698199908737
+Passphrase for the private key: 123456
+Confirm: 123456
+<SNIP>
 ```
