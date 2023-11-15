@@ -1,0 +1,76 @@
+# Test credentials for local debug
+
+This page gives some credentials for offline testing.
+You can use two browser tabs to run in two different identities.
+
+## Connection
+
+You are suggested to use the local NFD node when you are using the provided credentials.
+This is because if multiple people are operating as the same identity on the testbed,
+there will be a sync conflict and the workspace will be btoken.
+
+## Steps to use
+
+In the first tab:
+- Click `Workspace` on the left panel and click the human plus icon on the right.
+- Input the trust anchor in base64
+- Input the first safebag and the provided passphrase (123456)
+- Click the violet `CREATE`.
+
+If you need a second tab:
+- Click `Workspace` on the left panel and click the human plus icon on the right.
+- Input the trust anchor in base64
+- Input the second safebag and the provided passphrase (123456)
+- Click the azure `JOIN`.
+
+## Credentials
+
+### Trust Anchor
+
+```
+Bv0BPQc0CA1uZG4td29ya3NwYWNlCAR0ZXN0CANLRVkICFJS7LZ8gfUFCARzZWxm
+NggAAAGLZIrN/xQJGAECGQQANu6AFVswWTATBgcqhkjOPQIBBggqhkjOPQMBBwNC
+AATxuBAe/TYwLQ9e8Zt4cEXW1NPYAW3uooS+ZXTWeqLaXWF8Rlj4CzVzX8SPYiV8
+peenggFj5b3qEuMiBPlDQblvFlUbAQMcJgckCA1uZG4td29ya3NwYWNlCAR0ZXN0
+CANLRVkICFJS7LZ8gfUF/QD9Jv0A/g8yMDIzMTAyNVQwMTU1MDD9AP8PMjA0MzEw
+MjBUMDE1NTAwF0YwRAIgRWW2rafR0vHSsA7uAeb78nSFUPxO0gAwl9KKMzJwuJgC
+IEi9gc1gaM3/GYatfQUytQhvOnFxEEnWx+q4MxK7+Knh
+```
+
+### Safebag 1
+
+Passphrase: 123456
+```
+gP0CTAb9AVcHPAgNbmRuLXdvcmtzcGFjZQgEdGVzdAgGbm9kZS0xCANLRVkICB5p
+PHZRduI4CARyb290NggAAAGLZJg/khQJGAECGQQANu6AFVswWTATBgcqhkjOPQIB
+BggqhkjOPQMBBwNCAASk9iDwa34xP6AVh+Tq1p3DOm+vnKrk1NhQVqI0xu2DfMC+
+iVeadwFVARAdyK0qbL0jglvafAKuInA724bah4iBFmUbAQMcNgc0CA1uZG4td29y
+a3NwYWNlCAR0ZXN0CANLRVkICFJS7LZ8gfUFCARzZWxmNggAAAGLZIrN//0A/Sb9
+AP4PMjAyMzEwMjVUMDIwOTQy/QD/DzIwMjQxMDI0VDAyMDk0MRdIMEYCIQDEBkRW
+NaTY/ZXMTxiaqODxQgdqsr4euk++p5He2poe1QIhALsIQ5lMaezohdK26F6XKEbs
+U4y4gzmjKndqWgVK+VtSge8wgewwVwYJKoZIhvcNAQUNMEowKQYJKoZIhvcNAQUM
+MBwECM1iEbeCGkEuAgIIADAMBggqhkiG9w0CCQUAMB0GCWCGSAFlAwQBKgQQNGCb
+h/XjiJahRrixryuvsASBkFeDVAPuLCMhNlozQUsYOUwR3Ub9EeITN6K/sETfFKFr
+FXtrkiFrM5LX2+qHa3Ki83OU69HLCDvD18lPejvZ+K1+UWWsxLinO3h1BHtUxhq9
+qpNeJ/HDJ+ghmgCx9XhaFkv/itWoU6AqKWWzUHCIzeXktQ22b17Ebj9kXcqGJTGL
+AqzhtnXfjep41mfBjBUuiw==
+```
+
+### Safebag 2
+
+Passphrase: 123456
+```
+gP0CSwb9AVYHPAgNbmRuLXdvcmtzcGFjZQgEdGVzdAgGbm9kZS0yCANLRVkICG0T
+2mtJZDFWCARyb290NggAAAGLZJoxgRQJGAECGQQANu6AFVswWTATBgcqhkjOPQIB
+BggqhkjOPQMBBwNCAATvyM+YO9/RWllBkDkr/Pu/TCZMiEDY6H7rkwoHhU267LdH
++XM4HgavvQcU7/kQx0SMPzFlKl1cBRHgami6C9+XFmUbAQMcNgc0CA1uZG4td29y
+a3NwYWNlCAR0ZXN0CANLRVkICFJS7LZ8gfUFCARzZWxmNggAAAGLZIrN//0A/Sb9
+AP4PMjAyMzEwMjVUMDIxMTQ5/QD/DzIwMjQxMDI0VDAyMTE0OBdHMEUCIC4AvX8F
+Q19e+08fUvL6+UcLMhtcsbRlcX/VA4b+0uRxAiEAhEHYzYBBBNOCH7LelcwJ12f+
+amtgBvXaTSAjmWA4CWuB7zCB7DBXBgkqhkiG9w0BBQ0wSjApBgkqhkiG9w0BBQww
+HAQIfAcyXQiSbSgCAggAMAwGCCqGSIb3DQIJBQAwHQYJYIZIAWUDBAEqBBAeVjub
+zfiRo/JfPmnW0bS9BIGQ183XD0RmcyNdxMzJtXKiNY12ST1G2Em5DfYHtWueywdI
+xIr0U+no8kchpCABShtoz9aqFb5TgEmbevYavyFbF5P3byqK36jELjuAvVaJAQRl
+fnI+BXFXipCPj8vqDswoovUHn/rBMXsoaUHjNqZ2/4nIBlc5PWNcDhZywF4e/Wvz
+wTeeVxSVnsyT6d8V2bTA
+```
