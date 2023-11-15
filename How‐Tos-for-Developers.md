@@ -28,9 +28,11 @@ since the File System API on Firefox is limited.
 You can use [solid-devtools](https://github.com/thetarnav/solid-devtools) to examine signals.
 Install the Chrome extension, and uncomment the following code:
 
-https://github.com/zjkmxy/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/vite.config.ts#L4
-https://github.com/zjkmxy/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/vite.config.ts#L11-L13
-https://github.com/zjkmxy/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/src/index.tsx#L4
+https://github.com/UCLA-IRL/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/vite.config.ts#L4
+
+https://github.com/UCLA-IRL/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/vite.config.ts#L11-L13
+
+https://github.com/UCLA-IRL/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/src/index.tsx#L4
 
 Then, you can see a `Solid` panel in the F12 development tools, where components and signals can be examined.
 
@@ -57,7 +59,7 @@ the `4173` port.
 
 To enable this, set the following to be `true`:
 
-https://github.com/zjkmxy/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/vite.config.ts#L19
+https://github.com/UCLA-IRL/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc78889a64686ebdd8/vite.config.ts#L19
 
 In the current configuration, SW may offer out-of-dated pages sometimes.
 This is because this application is a Single Page App (SPA),
