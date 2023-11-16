@@ -1,12 +1,13 @@
-# Quick Start
-## Basic notes
+## Notices Before Started
 
 - Suggested browsers: Chrome or Edge 111+.
   - Firefox 111+ and Chrome for Android have problems with a small feature, but good generally. Safari is not tested.
 - Please open one tab at one time.
 - Manual refresh (F5 or Ctrl+R) will reload everything, disconnecting from both the testbed and the workspace.
 
-## Connect to the testbed
+## Get Started
+
+### Connect to the testbed
 
 You can connect to the testbed and obtain a testbed certificate using the following the steps.
 You will need an email to receive the PIN code.
@@ -20,7 +21,7 @@ You will need an email to receive the PIN code.
   The saved profile should start with `wss`. Typically, it is `wss://suns.cs.ucla.edu/ws/` if you applied in LA.
 - Click the green triangle to connect to the testbed node.
 
-## Bootstrap to the Hackathon demo workspace
+### Bootstrap to the Hackathon demo workspace
 
 We have set up an NDN certificate server for demonstrations in retreat and hackathon.
 
@@ -34,6 +35,10 @@ We have set up an NDN certificate server for demonstrations in retreat and hacka
 However, if you do this before the demo in the retreat, the workspace is likely to be completely empty,
 since no one has created the test workspace.
 Please use the debug workspace to try out other functions.
+
+### Demonstration
+
+![bootstrap](https://github.com/UCLA-IRL/ndn-workspace-solid/assets/20589693/3ca3c244-12dc-4c42-8cd8-df4befc5304c)
 
 ## LaTeX file editing
 
