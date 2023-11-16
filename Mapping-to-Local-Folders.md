@@ -19,6 +19,10 @@ and then compile / edit using a text editor.
     If you need to create a new file, please use the browser app.
 - To stop syncing, navigate to any page other than `LaTeX`.
 
+## Demo
+
+![file-mapping](https://github.com/UCLA-IRL/ndn-workspace-solid/assets/20589693/234f2457-1265-4452-9b8f-02004538b59a)
+
 ## Mechanism
 
 - Keep the handle of the directory the user selected.
