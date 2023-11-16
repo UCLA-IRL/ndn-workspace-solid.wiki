@@ -82,7 +82,7 @@ This function allows you to download a tarball containing all files.
 - Click the menu icon and then select `Download as ZIP`.
 - Note: in some case there may be multiple files with the same name in the same folder. When exporting, only one version will be saved.
 
-### Map to a local disk folder.
+### Map to a local disk folder
 
 This feature is only supported on the PC version of Chrome and Edge 111+.
 After folder mapping, workspace files will be synced up with a folder in the local disk, and you can edit them in a normal text editor.
@@ -99,6 +99,8 @@ After folder mapping, workspace files will be synced up with a folder in the loc
     Otherwise, there is a chance of conflict.
     You can shutdown the connection and work in the offline mode to ensure this.
 - To end the sync, you need to navigate to a different browser page such as `Workspace` or `Connection`.
+
+Please check [here](../Mapping-to-Local-Folders) for more details.
 
 ## A-Frame AR demo
 
