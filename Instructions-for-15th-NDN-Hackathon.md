@@ -100,7 +100,7 @@ After folder mapping, workspace files will be synced up with a folder in the loc
     You can shutdown the connection and work in the offline mode to ensure this.
 - To end the sync, you need to navigate to a different browser page such as `Workspace` or `Connection`.
 
-Please check [here](../Mapping-to-Local-Folders) for more details.
+Please check [here](Mapping-to-Local-Folders) for more details.
 
 ## A-Frame AR demo
 
