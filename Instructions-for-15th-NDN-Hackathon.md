@@ -16,7 +16,7 @@ You will need an email to receive the PIN code.
 - Click `ADD`.
 - Click `REACH TESTBED` to find a closest testbed node.
 - Fill in an email address and click `REQUEST`.
-- Check your inbox, write down the PIN code and click `GET CERT`
+- Check your inbox and *spam* folder, write down the PIN code and click `GET CERT`
 - Now you have obtained a valid certificate and saved the connection profile.
   The saved profile should start with `wss`. Typically, it is `wss://suns.cs.ucla.edu/ws/` if you applied in LA.
 - Click the green triangle to connect to the testbed node.
