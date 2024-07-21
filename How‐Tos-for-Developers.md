@@ -1,5 +1,6 @@
 # Install
 
+Please install [ndn-cxx](https://github.com/named-data/ndn-cxx/blob/master/docs/INSTALL.rst) to generate keys.
 You need [pnpm](https://pnpm.io/installation) to build this project.
 
 - Install dependencies: `pnpm install`
@@ -38,6 +39,8 @@ Then, you can see a `Solid` panel in the F12 development tools, where components
 
 Note: enabling devtools will add to loading latency by about 1 second.
 
+You can also use [NDN-Play Devtools](https://chromewebstore.google.com/detail/ndn-play-devtools/iknhkednlmhmcooifnplndiahiopfmnh) to investigate packets.
+
 # Check OPFS
 
 [Origin Private File System](https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system)
@@ -64,6 +67,7 @@ https://github.com/UCLA-IRL/ndn-workspace-solid/blob/dbb3c470b1fdc62c2a52a3cc788
 In the current configuration, SW may offer out-of-dated pages sometimes.
 This is because this application is a Single Page App (SPA),
 where almost all requests are satisfied only by JS (in-browser router) and the server cannot answer those requests.
+To make sure you have the latest version, check the _Config_ page and make sure the two versions are equal. If not, go back to the main page and press `Ctrl+R` to refresh.
 
 SA: https://tomwilderspin.medium.com/updating-progressive-web-applications-with-service-workers-ffca192ec16b
 
