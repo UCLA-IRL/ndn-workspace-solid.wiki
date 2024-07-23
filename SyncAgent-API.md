@@ -115,6 +115,11 @@ Current implementation provides 3 channels for the share latex project
   - Use LatestOnly delivery
   - Stored in temporary storage
 
+- `blobUpdate`: A temporary channel used when an `update` is too large for one packet.
+  - Segmented like a `blob`.
+  - Only object name is embedded in the sync packet, like a `blob`.
+  - But delivered to `update` callbacks.
+
 # Namespace
 
 WIP
